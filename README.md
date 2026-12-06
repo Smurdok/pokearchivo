@@ -6,11 +6,13 @@
 
 Proyecto independiente, no afiliado a The Pokémon Company. Beta de desarrollo, sin promesas de identificación infalible ni valoración certificada.
 
+[Página web](https://smurdok.github.io/pokearchivo/) · [Descargar la beta](https://github.com/Smurdok/pokearchivo/releases/tag/v0.1.0-beta.1)
+
 ## Dos maneras de usarlo
 
 | Quiero… | Qué hago |
 |---|---|
-| Usar la app sin programar | Descarga el ZIP de tu arquitectura en Releases cuando esté disponible. Extrae la carpeta completa y abre `Preparar_recursos.command` una vez. Después abre `PokeArchivo.app`. |
+| Usar la app sin programar | Descarga el ZIP de tu arquitectura en [Releases](https://github.com/Smurdok/pokearchivo/releases). Extrae la carpeta completa y abre `Preparar_recursos.command` una vez. Después abre `PokeArchivo.app`. |
 | Crear mi propia versión | Clona o haz fork del repositorio, instala dependencias gratuitas, genera tus recursos y compila. Puedes hacerlo con Codex u otro agente de desarrollo. |
 
 ### Compatibilidad prevista
