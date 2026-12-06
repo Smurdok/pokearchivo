@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Archivo privado de cartas y clasificación por expansión.">
+  <title>PokéArchivo</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script defer src="/assets/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Ir al contenido</a>
+  <aside class="sidebar">
+    <div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><div>PokéArchivo<small>Álbum digital</small></div></div>
+    <nav aria-label="Secciones">
+      <button data-view="home" aria-current="page"><span class="nav-icon" aria-hidden="true">⌂</span>Inicio</button>
+      <button data-view="cards"><span class="nav-icon" aria-hidden="true">▱</span>Mi colección</button>
+      <button data-view="import"><span class="nav-icon" aria-hidden="true">＋</span>Importar</button>
+      <button data-view="review"><span class="nav-icon" aria-hidden="true">▤</span>Importaciones<span id="nav-count" class="nav-count" aria-label="Cartas pendientes"></span></button>
+      <button data-view="expansions"><span class="nav-icon" aria-hidden="true">▥</span>Expansiones</button>
+      <button data-view="valuation"><span class="nav-icon" aria-hidden="true">$</span>Valoración</button>
+      <hr>
+      <button data-view="settings"><span class="nav-icon" aria-hidden="true">⚙</span>Configuración</button>
+    </nav>
+    <div class="side-bottom"><span class="dot" aria-hidden="true"></span><div><strong>Archivo privado</strong><small>Procesamiento local</small></div></div>
+  </aside>
+  <main id="content" tabindex="-1">
+    <header class="topbar">
+      <div class="collection-label"><span class="collection-icon" aria-hidden="true">▱</span><div><span class="muted">Colección activa</span><strong id="collection">Sin colección</strong></div></div>
+      <button id="choose-collection" class="secondary">Cambiar colección</button>
+    </header>
+    <div class="content">
+      <div id="job-strip" class="job-strip" aria-live="polite" hidden></div>
+      <p id="notice" role="status" aria-live="polite"></p>
+      <section id="view" aria-labelledby="title"></section>
+    </div>
+  </main>
+</body>
+</html>

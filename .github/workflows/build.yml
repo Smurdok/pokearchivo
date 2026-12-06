@@ -1,0 +1,29 @@
+name: Build candidates (manual, public repository)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    if: github.event.repository.private == false
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [macos-15, macos-15-intel]
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sh scripts/setup_macos.sh
+        env:
+          POKE_PYTHON: python
+      - run: sh scripts/prepare_resources.sh
+      - run: .venv/bin/python -m unittest discover -s tests -v
+      - run: sh scripts/build_product.sh
+      - run: sh scripts/package_release.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: candidate-${{ matrix.runner }}
+          path: build/releases/*.zip
